@@ -1,0 +1,6 @@
+{
+  "name": "RentEase",
+  "description": "Multi-apartment rent collection, tenant management, UPI payments, and maintenance tracking platform powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
